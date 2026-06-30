@@ -21,7 +21,7 @@ n_ice_905 = 1.3031;  % Real component of refr. index of ice, 905 nm.
 k_ice_905 = 4.3200e-7; % Imag. component of refr. index of ice, 905 nm.
 lambda_905 = 905e-9; % Wavelength (m)
 
-folder = 'C:\Users\dolor\SnowLiDARMonteCarlo\Experiments_021623\' % Folder containing curve fit results
+folder = 'C:\Users\dolor\TDDOforSnow\Data\Experiments_021623\' % Folder containing curve fit results
 datafile = 'SRange_300x300nested.mat'; % Filename of MATLAB workspace containing curve fit results 
 %datafile = 'SRange_300x300nested_redone_usethisone.mat'; % For 01/17 collect 
 load([folder datafile], 'betas_640', 'betas_905', 'gammas_640', 'gammas_905', ...

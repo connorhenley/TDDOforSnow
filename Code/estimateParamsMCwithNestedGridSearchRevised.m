@@ -23,7 +23,7 @@ k_ice_905 = 4.3200e-7; % Imag. component of refr. index of ice, 905 nm.
 lambda_905 = 905e-9; % Wavelength
 
 %% Load 640 nm data
-data_folder = 'C:\Users\dolor\SnowLiDARMonteCarlo\mcForSanityPlotsRevised\';
+data_folder = 'C:\Users\dolor\TDDOforSnow\Data\mcForSanityPlotsRevised\';
 suffix = 'run_0'; %'run_1'; %'run_0';
 load([data_folder 'sim_w_BG_' suffix '.mat'])
 
@@ -156,7 +156,7 @@ for ii = 1:length(ix_ss_640)
 end
 
 %% Load 905 nm data
-data_folder = 'C:\Users\dolor\SnowLiDARMonteCarlo\mcForSanityPlotsRevised\';
+data_folder = 'C:\Users\dolor\TDDOforSnow\Data\mcForSanityPlotsRevised\';
 suffix = 'run_2'; %'run_3'; %'run_2';
 load([data_folder 'sim_w_BG_' suffix '.mat'])
 

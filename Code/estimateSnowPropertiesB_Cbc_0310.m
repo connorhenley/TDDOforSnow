@@ -24,7 +24,7 @@ n_ice_905 = 1.3031;  % Real component of refr. index of ice, 905 nm.
 k_ice_905 = 4.3200e-7; % Imag. component of refr. index of ice, 640 nm.
 lambda_905 = 905e-9; % Wavelength
 
-folder = 'C:\Users\dolor\SnowLiDARMonteCarlo\Experiments_031023\' % Folders 
+folder = 'C:\Users\dolor\TDDOforSnow\Data\Experiments_031023\' % Folders 
 % containing curve fit results Filenames of MATLAB workspaces containing 
 % curve fit results for different concentrations of added soot
 filenames = {'SRange_300x300_0ppbw_nested.mat'; ...

@@ -19,8 +19,8 @@ lambda_905 = 905e-9; % Wavelength
 
 %% Load data
 
-datafile640 = 'C:\Users\dolor\SnowLiDARMonteCarlo\Experiments_012423\data640_012423.txt';
-datafile905 = 'C:\Users\dolor\SnowLiDARMonteCarlo\Experiments_012423\data905_012423.txt';
+datafile640 = 'C:\Users\dolor\TDDOforSnow\Data\Experiments_012423\data640_012423.txt';
+datafile905 = 'C:\Users\dolor\TDDOforSnow\Data\Experiments_012423\data905_012423.txt';
 
 % Import 640 nm data
 data640 = readmatrix(datafile640, 'NumHeaderLines', 10);
