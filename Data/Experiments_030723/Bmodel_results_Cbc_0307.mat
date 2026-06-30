@@ -1,0 +1,251 @@
+# Created by Octave 6.2.0, Wed Nov 15 18:05:50 2023 EST <connor@Connors-MacBook-Pro.local>
+# name: Cbcs
+# type: matrix
+# rows: 1
+# columns: 5
+ 2.7801896840484826e-08 1.0796684833947386e-07 1.6994111668250833e-07 2.2051729452849813e-07 2.1812883490856302e-07
+
+
+# name: betas_640
+# type: scalar
+101196826.57810149
+
+
+# name: betas_905
+# type: scalar
+635244287.34289467
+
+
+# name: c
+# type: scalar
+299792458
+
+
+# name: filenames
+# type: cell
+# rows: 5
+# columns: 1
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 31
+SRange_300x300_0ppbw_nested.mat
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 33
+SRange_300x300_250ppbw_nested.mat
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 33
+SRange_300x300_500ppbw_nested.mat
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 33
+SRange_300x300_750ppbw_nested.mat
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 34
+SRange_300x300_1000ppbw_nested.mat
+
+
+
+
+
+# name: folder
+# type: sq_string
+# elements: 1
+# length: 52
+/Users/connor/Documents/SnowCode/Experiments_030723/
+
+
+# name: gammas_640
+# type: scalar
+197206.74886852689
+
+
+# name: gammas_905
+# type: scalar
+218341.27808237696
+
+
+# name: ix_ss_640
+# type: scalar
+2
+
+
+# name: ix_ss_905
+# type: scalar
+5
+
+
+# name: ixs_640
+# type: matrix
+# rows: 1
+# columns: 5
+ 1 1 1 1 1
+
+
+# name: ixs_905
+# type: matrix
+# rows: 1
+# columns: 5
+ 1 1 1 1 1
+
+
+# name: k_ice_640
+# type: scalar
+1.22e-08
+
+
+# name: k_ice_905
+# type: scalar
+4.32e-07
+
+
+# name: kk
+# type: scalar
+5
+
+
+# name: lambda_640
+# type: scalar
+6.4000000000000001e-07
+
+
+# name: lambda_905
+# type: scalar
+9.0500000000000002e-07
+
+
+# name: n_ice_640
+# type: scalar
+1.3083
+
+
+# name: n_ice_905
+# type: scalar
+1.3030999999999999
+
+
+# name: outfile
+# type: sq_string
+# elements: 1
+# length: 27
+Bmodel_results_Cbc_0307.mat
+
+
+# name: rho_air
+# type: scalar
+1.379
+
+
+# name: rho_ice
+# type: scalar
+916.5
+
+
+# name: rhos
+# type: matrix
+# rows: 1
+# columns: 5
+ 250.39889121898071 284.78923496140965 292.43743349770307 218.69603924929106 227.9679540762464
+
+
+# name: rs
+# type: matrix
+# rows: 1
+# columns: 5
+ 9.5533877019538137e-05 0.00011045752885567547 9.3450986818616969e-05 7.3910663336303558e-05 8.7167623056811332e-05
+
+
+# name: rs_905
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.00010448935398387948 0.00013195971143585276 0.00013280118936553491 9.6806029587819128e-05 0.00010709466845993555
+
+
+# name: ss_640
+# type: scalar
+0.080000000000000002
+
+
+# name: ss_905
+# type: scalar
+0.050000000000000003
+
+
+# name: var_Cbcs
+# type: matrix
+# rows: 1
+# columns: 5
+ 4.6357387438939584e-18 9.4682784341302903e-17 1.1481341812171864e-17 3.3267417624283125e-16 3.2871485547818387e-17
+
+
+# name: var_rhos
+# type: matrix
+# rows: 1
+# columns: 5
+ 44.600182356830594 480.1905980811448 26.218750378183913 316.37882059688241 31.798345489676464
+
+
+# name: var_rs
+# type: matrix
+# rows: 1
+# columns: 5
+ 5.942851832224888e-12 6.765821531642653e-11 2.6340676400644357e-12 3.1199362129761645e-11 4.1141921300024627e-12
+
+
+# name: var_vs
+# type: matrix
+# rows: 1
+# columns: 5
+ 5.3257354714724453e-05 0.00057339857510171281 3.1307972642266665e-05 0.00037778991435387729 3.7970601813597658e-05
+
+
+# name: vars_beta_640
+# type: scalar
+376133230729.58923
+
+
+# name: vars_beta_905
+# type: scalar
+117109889968749.42
+
+
+# name: vars_gamma_640
+# type: scalar
+831332.20945653797
+
+
+# name: vars_gamma_905
+# type: scalar
+13368262.194061268
+
+
+# name: vs
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.27211690172007935 0.3096970072388347 0.31805458895348598 0.23747355732115324 0.24760545772225356
+
+
+# name: vs_905
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.27636656276596516 0.32938536493596399 0.35046277372205231 0.26662888027571086 0.27798898353838752
+
+
